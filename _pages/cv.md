@@ -12,40 +12,19 @@ redirect_from:
 Education
 ======
 * B.S. in Interdisciplinary Studies: Astrobiology & Abiogenesis
+* Minors: Biology, Chemistry
+* Awards: LaNoue Award, Fall 2026
 
-Work experience
+Experience
 ======
 * May 2025 - August 2026: Orientation Peer Ambassador
-  * University of Maryland, Baltimore County: Office of Undergraduate Admissions and Orientation
+  * University of Maryland, Baltimore County: Office of Undergraduate Admissions and Orientation (Baltimore, MD)
   * Supervisor: Racquel Barnes
   
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* August 2022 - Present: Shift Manager
+  * Abbraccio Gelato (Middletown, MD)
+  
+* September 2026 - Present: Hostess
+  * Dublin Roasters (Frederick, MD)
+  
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
