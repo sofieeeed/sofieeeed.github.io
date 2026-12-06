@@ -8,6 +8,9 @@
 # Uncomment a link to bring that page back into the header.
 
 main:
+  - title: "Research"
+    url: /research/
+    
   - title: "CV"
     url: /cv/
 
