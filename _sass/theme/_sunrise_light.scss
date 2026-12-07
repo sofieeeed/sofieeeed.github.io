@@ -2,7 +2,7 @@
    SUNRISE THEME - LIGHT VERSION
    ========================================================================== */
 /* Color codes used for the theme */
-$primary-color              : #fc3a52;
+$primary-color              : #8a3f1c;   // mars noachian (capstone palette)
 $dark-primary-color         : mix(#000, $primary-color, 40%);
 $darker-primary-color       : mix(#000, $primary-color, 60%);
 $light-primary-color        : mix(#fff, $primary-color, 50%);
@@ -11,18 +11,18 @@ $background                 : #fdf6ec;
 $background-light           : mix(#fff, $background, 20%);
 $background-lighter        : #ffffff;
 $text                      : #000000;
-$text-muted                : #0e2431;
-$link                      : mix(#000, $primary-color, 10%);
-$link-dark                 : mix(#000, $link, 25%);
-$link-light                : mix(#fff, $link, 25%);
-$footer                    : #fc3a52;
+$text-muted                : #333333;   // text_sub
+$link                      : #8a3f1c;   // mars noachian
+$link-dark                 : #5c2a14;   // mars pre-noachian (visited links)
+$link-light                : #b85a28;   // mars hesperian (hovered links)
+$footer                    : mix(#fff, #d9824a, 70%);   // pale tint of mars amazonian
 $border                    : mix(#000, $background, 20%);
 $border-dark               : mix(#000, $background, 30%);
 
 /* Color codes used for the site */
 $danger-color               : #cc6666;
-$info-color                 : #81a2be;
-$notice-color               : #de935f;
+$info-color                 : #2e8c99;   // earth proterozoic
+$notice-color               : #b85a28;   // mars hesperian
 $success-color              : #b5bd68;
 $warning-color              : #f0c674;
 
