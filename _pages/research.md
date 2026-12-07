@@ -3,9 +3,7 @@ layout: single
 title: "Research"
 permalink: /research/
 author_profile: true
-redirect_from:
-  - /research
-  ---
+---
 
 ## Senior Capstone Project: **Identifying Sites on the Martian Surface with Microfossil Preservation Potential**
 ------
