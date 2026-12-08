@@ -15,14 +15,18 @@ toc_label: "On this page"
 
 
 ### Abstract
+Mars likely hosted environments capable of supporting life at some point in its history, including standing water, hydrothermal systems, and fine-grained sediments, but where evidence of that life would actually be preserved and detectable on the Martian surface today is still a topic of research. A lot of the existing research approaches this question through biosignatures in a broader sense, which can include anything from organic molecules and isotopic ratios to atmospheric gases and fossil structures, and many of these can also be produced by abiotic processes. For my project, I narrowed this focus to microfossils specifically. This was a methodological choice and not just a way of making the project smaller, since microfossils are preserved in specific rock types that can be identified and mapped using orbital data, which is not really possible for something like an atmospheric signal. At the same time, the history of microfossil research on Earth, where several structures originally identified as fossils were later argued to be abiotic, shows why any site identified in this project should be treated as having preservation potential and not as evidence that life was actually there.
 
+For this project, I used R to screen a catalog of ancient Martian lake basins and pick out a smaller number of craters to look at more closely, with Jezero Crater, the Perseverance landing site, included as a reference site since it is already one of the most well-studied places on Mars. For each of the selected craters, I then built a weighted suitability model in ArcGIS Pro, combining several surface characteristics that connect back to microfossil preservation, including terrain, grain size, mineralogy, and signs of past water, into one map showing where preservation potential is highest within each crater. The point of this last step was to compare the craters to each other and also to narrow down specific areas inside each crater where a future lander or sample collection mission would be most likely to find rock that could hold microfossils.
+
+These maps cannot show that microfossils exist on Mars, and that was never the goal of this project. What they do provide is a method, based on publicly available orbital data and clear criteria, for narrowing down where future missions should focus their search. Since the same approach can be applied to other sites, it does not have to stay limited to one landing site. Overall, this project shows that combining planetary geology, research on how microfossils are preserved, and GIS mapping can take a really broad question about where life on Mars might be preserved and turn it into something that can actually be mapped and compared across sites. 
 
 ### Study sites
 
-- **Jezero Crater**: my reference site and the Perseverance rover's landing site
+- **Jezero Crater**
 - **Holden Crater**
-- **Gale Crater**: home of the Curiosity rover
-- **Gusev Crater**: explored by the Spirit rover
+- **Gale Crater**
+- **Gusev Crater**
 
 [read my research paper!]
 
