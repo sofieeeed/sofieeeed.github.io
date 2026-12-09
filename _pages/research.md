@@ -6,7 +6,6 @@ author_profile: true
 toc: true
 toc_label: "On this page"
 ---
-
 ## Senior Capstone Project: **Identifying Sites on the Martian Surface with Microfossil Preservation Potential**
 ------
 **Program**: B.S. in Interdisciplinary Studies (Individualized Study Program), University of Maryland, Baltimore County  
