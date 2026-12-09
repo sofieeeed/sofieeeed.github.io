@@ -28,8 +28,14 @@ These maps cannot show that microfossils exist on Mars, and that was never the g
 - **Gale Crater**
 - **Gusev Crater**
 
-[read my research paper!]
+[Read my research paper (PDF)]({{ '/files/capstone-paper.pdf' | relative_url }}){: .btn .btn--primary target="_blank"}
 
+<div style="position: relative; width: 100%; height: 85vh; margin-top: 1em;">
+  <iframe src="{{ '/files/capstone-paper.pdf' | relative_url }}#view=FitH"
+          style="width: 100%; height: 100%; border: 1px solid #ddd;"
+          title="Capstone paper: Identifying Sites on the Martian Surface with Microfossil Preservation Potential">
+  </iframe>
+</div>
 
 ### Presentations
 
