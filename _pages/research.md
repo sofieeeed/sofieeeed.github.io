@@ -39,6 +39,6 @@ These maps cannot show that microfossils exist on Mars, and that was never the g
 
 ### Presentations
 
-- INDS 490 Capstone Presentation, UMBC, December 4 2026 [watch link]
+- INDS 490 Capstone Presentation, UMBC, December 4 2026
 - GES Department Graduate Lightning Talk, December 9 2026
 
