@@ -43,7 +43,7 @@ These maps cannot show that microfossils exist on Mars, and that was never the g
 ------
 **Program**: Individualized Study Program, University of Maryland, Baltimore County  
 **Course**: INDS 490 Capstone, Fall 2026  
-**Supervised by**: Dr. Stephen Freeland, Professor Steven McAlpine
+**Supervised by**: Dr. Stephen Freeland, Dr. Sean Brown, Professor Steven McAlpine
 
 ### Abstract
 Across the country, NASA and other educational institutions have been deeply involved in creating simulated missions to other worlds within the solar system in order to bring complex, real science into the classroom. UMBC’s Individualized Study department has created one such project, Mission to Europa, a role-playing game (RPG) designed to immerse students in the scientific processes of search for life elsewhere in the universe.
