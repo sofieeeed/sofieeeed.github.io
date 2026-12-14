@@ -56,4 +56,13 @@ This project focuses the process of the game design and development of Mission t
 
 - Undergraduate Research and Creative Achievement Day (URCAD), UMBC, April 22 2026
 
+<figure style="margin-top: 1em;">
+  <a href="{{ '/files/FINAL_URCAD_poster.png' | relative_url }}" target="_blank">
+    <img src="{{ '/files/FINAL_URCAD_poster.png' | relative_url }}"
+         alt="URCAD 2026 poster: Mission to Europa"
+         style="width: 100%; border: 1px solid #ddd;">
+  </a>
+  <figcaption>Check out my poster</figcaption>
+</figure>
+
 
