@@ -8,7 +8,7 @@ author_profile: true
 ------
 **Program**: Individualized Study Program, University of Maryland, Baltimore County  
 **Course**: INDS 490 Capstone, Fall 2026  
-**Supervised by**: Dr. Stephen Freeland, Dr. Dillon Mahmoudi
+**Supervised by**: Dr. Stephen Freeland, Dr. Dillon Mahmoudi, Professor Eric Brown
 
 
 ### Abstract
