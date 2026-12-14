@@ -39,7 +39,7 @@ These maps cannot show that microfossils exist on Mars, and that was never the g
 - INDS 490 Capstone Presentation, UMBC, December 4 2026
 - GES Department Graduate Lightning Talk, December 9 2026
 
-## ## **[Mission to Europa](https://urcad.umbc.edu/archives/urcad-2026/presenters-2026/abstracts-2006/#dominesey){: target="_blank"}**
+## **[Mission to Europa](https://urcad.umbc.edu/archives/urcad-2026/presenters-2026/abstracts-2006/#dominesey){: target="_blank"}**
 ------
 **Program**: Individualized Study Program, University of Maryland, Baltimore County  
 **Course**: INDS 490 Capstone, Fall 2026  
